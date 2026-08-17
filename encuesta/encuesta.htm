@@ -1,0 +1,526 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css" />
+    <link rel="stylesheet" href="plugins/ionicons.min.css" />
+    <link rel="stylesheet" href="plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css" />
+    <link rel="stylesheet" href="plugins/icheck-bootstrap/icheck-bootstrap.min.css" />
+    <link rel="stylesheet" href="plugins/jqvmap/jqvmap.min.css" />
+    <link rel="stylesheet" href="dist/css/adminlte.min.css" />
+    <link rel="stylesheet" href="plugins/overlayScrollbars/css/OverlayScrollbars.min.css" />
+    <link rel="stylesheet" href="plugins/daterangepicker/daterangepicker.css" />
+    <link rel="stylesheet" href="plugins/summernote/summernote-bs4.css" />
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet" />
+
+    <link rel="stylesheet" href="plugins/sweetalert2-theme-bootstrap-4/bootstrap-4.min.css" />
+    <link rel="stylesheet" href="plugins/toastr/toastr.min.css" />
+</head>
+<body>
+    <form id="formulario">
+        <!-- Content Header (Page header) -->
+        <div class="content-header">
+            <div class="container-fluid">
+                <div class="row mb-2">
+                    <div class="col-sm-6 col-lg-12">
+                        <h1 class="m-0 text-dark">
+                            <img src="imagenes/logo.png" class="img-fluid mb-2" alt="logo" height="80px" width="75px" />&nbsp;&nbsp;<b>SISTEMA DE TICKETS</b>
+                            &nbsp;&nbsp;encuesta de satisfaccion y calidad del servicio
+                        </h1>
+                    </div><!-- /.col -->
+                </div><!-- /.row -->
+            </div><!-- /.container-fluid -->
+            <!-- Main content -->
+            <section class="content">
+                <div class="container-fluid">
+                    <div id="informacion">
+                    </div>
+                    <!--div class="row mb-2">
+                        <div class="col-md-12">
+                            <div class="card-body">
+                                <div class="alert alert-info alert-dismissible">
+                                    <h5>
+                                        <i class="icon fas fa-info"></i>
+                                        Responsable
+                                    </h5>
+                                    Descripcion de incidente
+                                </div>
+                            </div>
+                        </div>
+                    </div-->
+                    <!-- Small boxes (Stat box) -->
+                    <!-- Calidad -->
+                    <div class="row mb-2">
+                        <div class="col-sm-6 col-lg-12">
+                            <h1 class="m-0 text-dark"><b>Calidad del servicio</b></h1>
+                        </div><!-- /.col -->
+                    </div><!-- /.row -->
+                    <div class="row">
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="c1" class="small-box bg-success">
+                                <div class="inner">
+                                    <h3>Bueno</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-grin-alt"></i>
+                                </div>
+                                <a href="#" onclick="calidad_1()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="c2" class="small-box bg-warning">
+                                <div class="inner">
+                                    <h3>Regular</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-meh"></i>
+                                </div>
+                                <a href="#" onclick="calidad_2()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="c3" class="small-box bg-danger">
+                                <div class="inner">
+                                    <h3>Malo</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-sad-cry"></i>
+                                </div>
+                                <a href="#" onclick="calidad_3()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <!-- RADIO BUTTON -->
+                        <input type="radio" name="calidad" value="1" id="cal1" />
+                        <input type="radio" name="calidad" value="2" id="cal2" />
+                        <input type="radio" name="calidad" value="3" id="cal3" />
+                    </div>
+                    <!-- /.row -->
+                    <!-- Tiempo -->
+                    <div class="row mb-2">
+                        <div class="col-sm-6 col-lg-12">
+                            <h1 class="m-0 text-dark"><b>Tiempo de respuesta</b></h1>
+                        </div><!-- /.col -->
+                    </div><!-- /.row -->
+                    <div class="row">
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="t1" class="small-box bg-success">
+                                <div class="inner">
+                                    <h3>Bueno</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-grin-alt"></i>
+                                </div>
+                                <a href="#" onclick="tiempo_1()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="t2" class="small-box bg-warning">
+                                <div class="inner">
+                                    <h3>Regular</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-meh"></i>
+                                </div>
+                                <a href="#" onclick="tiempo_2()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="t3" class="small-box bg-danger">
+                                <div class="inner">
+                                    <h3>Malo</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-sad-cry"></i>
+                                </div>
+                                <a href="#" onclick="tiempo_3()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <!-- RADIO BUTTON -->
+                        <input type="radio" name="tiempo" value="1" id="tmp1" />
+                        <input type="radio" name="tiempo" value="2" id="tmp2" />
+                        <input type="radio" name="tiempo" value="3" id="tmp3" />
+                    </div>
+                    <!-- /.row -->
+                    <!-- Atencion -->
+                    <div class="row mb-2">
+                        <div class="col-sm-6 col-lg-12">
+                            <h1 class="m-0 text-dark"><b>Atenci&oacute;n</b></h1>
+                        </div><!-- /.col -->
+                    </div><!-- /.row -->
+                    <div class="row">
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="a1" class="small-box bg-success">
+                                <div class="inner">
+                                    <h3>Bueno</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-grin-alt"></i>
+                                </div>
+                                <a href="#" onclick="atencion_1()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="a2" class="small-box bg-warning">
+                                <div class="inner">
+                                    <h3>Regular</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-meh"></i>
+                                </div>
+                                <a href="#" onclick="atencion_2()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <div class="col-lg-4 col-12">
+                            <!-- small box -->
+                            <div id="a3" class="small-box bg-danger">
+                                <div class="inner">
+                                    <h3>Malo</h3>
+                                    <p>&nbsp;</p>
+                                </div>
+                                <div class="icon">
+                                    <i class="fas fa-sad-cry"></i>
+                                </div>
+                                <a href="#" onclick="atencion_3()" class="small-box-footer">Seleccionar <i class="fas fa-arrow-circle-right"></i></a>
+                            </div>
+                        </div>
+                        <!-- ./col -->
+                        <input type="radio" name="atencion" value="1" id="atn1" />
+                        <input type="radio" name="atencion" value="2" id="atn2" />
+                        <input type="radio" name="atencion" value="3" id="atn3" />
+                    </div>
+                    <!-- /.row -->
+                    <!-- Atencion -->
+                    <div class="row mb-2">
+                        <div class="col-sm-6 col-lg-12">
+                            <h1 class="m-0 text-dark"><b>Comentario</b></h1>
+                        </div><!-- /.col -->
+                    </div><!-- /.row -->
+                    <div class="row">
+                        <div class="col-lg-12 col-12">
+                            <div class="form-group">
+                                <input id="txtComentario" type="text" class="form-control form-control-lg is-warning" placeholder="Ingrese comentario..." />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12 col-12">
+                            <div class="form-group">
+                                <button id="btnGuardar" type="button" onclick="guardar_encuesta()" class="btn btn-block btn-primary btn-lg">Guardar Encuesta</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- /.container-fluid -->
+                <div id="respuesta"></div>
+
+            </section>
+        </div>
+    </form>
+    <!-- jQuery -->
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <!-- jQuery UI 1.11.4 -->
+    <script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+    <!-- Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+    <script>
+    $.widget.bridge('uibutton', $.ui.button)
+    </script>
+    <!-- Bootstrap 4 -->
+    <script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- ChartJS -->
+    <script src="plugins/chart.js/Chart.min.js"></script>
+    <!-- Sparkline -->
+    <script src="plugins/sparklines/sparkline.js"></script>
+    <!-- JQVMap -->
+    <script src="plugins/jqvmap/jquery.vmap.min.js"></script>
+    <script src="plugins/jqvmap/maps/jquery.vmap.usa.js"></script>
+    <!-- jQuery Knob Chart -->
+    <script src="plugins/jquery-knob/jquery.knob.min.js"></script>
+    <!-- daterangepicker -->
+    <script src="plugins/moment/moment.min.js"></script>
+    <script src="plugins/daterangepicker/daterangepicker.js"></script>
+    <!-- Tempusdominus Bootstrap 4 -->
+    <script src="plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js"></script>
+    <!-- Summernote -->
+    <script src="plugins/summernote/summernote-bs4.min.js"></script>
+    <!-- overlayScrollbars -->
+    <script src="plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+    <!-- AdminLTE App -->
+    <script src="dist/js/adminlte.js"></script>
+    <!-- AdminLTE dashboard demo (This is only for demo purposes) -->
+    <script src="dist/js/pages/dashboard.js"></script>
+    <!-- AdminLTE for demo purposes -->
+    <script src="dist/js/demo.js"></script>
+
+    <script src="plugins/sweetalert2/sweetalert2.min.js"></script>
+    <script src="plugins/toastr/toastr.min.js"></script>
+
+    <script>
+
+    document.getElementById("cal1").style.visibility = "hidden";
+    document.getElementById("cal2").style.visibility = "hidden";
+    document.getElementById("cal3").style.visibility = "hidden";
+
+    document.getElementById("tmp1").style.visibility = "hidden";
+    document.getElementById("tmp2").style.visibility = "hidden";
+    document.getElementById("tmp3").style.visibility = "hidden";
+
+    document.getElementById("atn1").style.visibility = "hidden";
+    document.getElementById("atn2").style.visibility = "hidden";
+    document.getElementById("atn3").style.visibility = "hidden";
+
+
+
+
+    function calidad_1() {
+        $("#cal1").prop("checked", true);
+
+        $("#c1").removeClass();
+        $("#c2").removeClass();
+        $("#c3").removeClass();
+        $("#c1").addClass("small-box bg-gray");
+        $("#c2").addClass("small-box bg-warning");
+        $("#c3").addClass("small-box bg-danger");
+
+    }
+    function calidad_2() {
+        $("#cal2").prop("checked", true);
+        $("#c1").removeClass();
+        $("#c2").removeClass();
+        $("#c3").removeClass();
+        $("#c1").addClass("small-box bg-success");
+        $("#c2").addClass("small-box bg-gray");
+        $("#c3").addClass("small-box bg-danger");
+    }
+    function calidad_3() {
+        $("#cal3").prop("checked", true);
+        $("#c1").removeClass();
+        $("#c2").removeClass();
+        $("#c3").removeClass();
+        $("#c1").addClass("small-box bg-success");
+        $("#c2").addClass("small-box bg-warning");
+        $("#c3").addClass("small-box bg-gray");
+    }
+
+    function tiempo_1() {
+        $("#tmp1").prop("checked", true);
+
+        $("#t1").removeClass();
+        $("#t2").removeClass();
+        $("#t3").removeClass();
+        $("#t1").addClass("small-box bg-gray");
+        $("#t2").addClass("small-box bg-warning");
+        $("#t3").addClass("small-box bg-danger");
+    }
+    function tiempo_2() {
+        $("#tmp2").prop("checked", true);
+
+        $("#t1").removeClass();
+        $("#t2").removeClass();
+        $("#t3").removeClass();
+        $("#t1").addClass("small-box bg-success");
+        $("#t2").addClass("small-box bg-gray");
+        $("#t3").addClass("small-box bg-danger");
+    }
+    function tiempo_3() {
+        $("#tmp3").prop("checked", true);
+
+        $("#t1").removeClass();
+        $("#t2").removeClass();
+        $("#t3").removeClass();
+        $("#t1").addClass("small-box bg-success");
+        $("#t2").addClass("small-box bg-warning");
+        $("#t3").addClass("small-box bg-gray");
+    }
+
+    function atencion_1() {
+        $("#atn1").prop("checked", true);
+
+        $("#a1").removeClass();
+        $("#a2").removeClass();
+        $("#a3").removeClass();
+        $("#a1").addClass("small-box bg-gray");
+        $("#a2").addClass("small-box bg-warning");
+        $("#a3").addClass("small-box bg-danger");
+    }
+    function atencion_2() {
+        $("#atn2").prop("checked", true);
+
+        $("#a1").removeClass();
+        $("#a2").removeClass();
+        $("#a3").removeClass();
+        $("#a1").addClass("small-box bg-success");
+        $("#a2").addClass("small-box bg-gray");
+        $("#a3").addClass("small-box bg-danger");
+    }
+    function atencion_3() {
+        $("#atn3").prop("checked", true);
+
+        $("#a1").removeClass();
+        $("#a2").removeClass();
+        $("#a3").removeClass();
+        $("#a1").addClass("small-box bg-success");
+        $("#a2").addClass("small-box bg-warning");
+        $("#a3").addClass("small-box bg-gray");
+    }
+
+    function guardar_encuesta() {
+        //var a = $_GET["folio"];
+        valor = false;
+        if ($("#formulario input[name='calidad']:radio").is(':checked')) {
+            valor = true;
+            //alert($('input:radio[name=calidad]:checked').val());
+        }
+        else {
+            alert("Seleccione la calidad del servicio");
+            return;
+        }
+        if ($("#formulario input[name='tiempo']:radio").is(':checked')) {
+            valor = true;
+            //alert($('input:radio[name=tiempo]:checked').val());
+        }
+        else {
+            alert("Seleccione el tiempo del servicio");
+            return;
+        }
+        if ($("#formulario input[name='atencion']:radio").is(':checked')) {
+            valor = true;
+            //alert($('input:radio[name=atencion]:checked').val());
+        }
+        else {
+            alert("Seleccione la atencion del servicio");
+            return;
+        }
+
+        if (valor == true) {
+            //GUARDAR FORMULARIO
+            var id = $.get("folio");
+            var cali = $('input:radio[name=calidad]:checked').val();
+            var tiem = $('input:radio[name=tiempo]:checked').val();
+            var aten = $('input:radio[name=atencion]:checked').val();
+            var come = $('#txtComentario').val();
+
+            //alert(come);
+
+
+            resp_eq_tipo(id, cali, tiem, aten, come);
+        }
+    }
+
+    function resp_eq_tipo(dato, dato1, dato2, dato3, dato4) {
+        var pageUrl = "encuesta.aspx/agrega_encuesta";
+        $.ajax({
+            type: 'POST',
+            contentType: 'application/json; charset=utf-8',
+            url: pageUrl,
+            data: "{ folio: '" + dato + "', calidad: '" + dato1 + "', tiempo: '" + dato2 + "', atencion: '" + dato3 + "', comentario: '" + dato4 + "'}", //
+            dataType: "json",
+            success: function (data) {
+                onSuccess(data);
+            },
+            error: function (data, success, error) {
+                alert("Error: " + error);
+            }
+        });
+        return false;
+    }
+    function onSuccess(data) {
+        //alert(data.d);
+        //$("#respuesta").html(data.d);
+        if (data.d == "error") {
+            Swal.fire(
+              'Error!',
+              'La encuesta no fue guardada!',
+              'error'
+            )
+        }
+        if (data.d == "La encuesta ya fue registrada anteriormente") {
+            Swal.fire(
+              'Informaci&oacute;n!',
+              'La encuesta ya fue realizada anteriormente!',
+              'info'
+            )
+        }
+        if (data.d == "guardado") {
+            Swal.fire(
+              'Buen trabajo!',
+              'La encuesta guardada satisfactoriamente!',
+              'success'
+            )
+        }
+
+    }
+
+    function informacion(dato2) {
+        var pageUrl = "encuesta.aspx/detalle";
+        $.ajax({
+            type: 'POST',
+            contentType: 'application/json; charset=utf-8',
+            url: pageUrl,
+            data: "{ folio2: '" + dato2 + "'}", //
+            dataType: "json",
+            success: function (data1) {
+                onSuccess1(data1);
+            },
+            error: function (data1, success, error) {
+                alert("Error: " + error);
+            }
+        });
+        return false;
+    }
+    function onSuccess1(data1) {
+        //alert(data1.d);
+        $("#informacion").html(data1.d);
+    }
+
+    (function ($) {
+        $.get = function (key) {
+            key = key.replace(/[\[]/, '\\[');
+            key = key.replace(/[\]]/, '\\]');
+            var pattern = "[\\?&]" + key + "=([^&#]*)";
+            var regex = new RegExp(pattern);
+            var url = unescape(window.location.href);
+            var results = regex.exec(url);
+            if (results === null) {
+                return null;
+            } else {
+                return results[1];
+            }
+        }
+    })(jQuery);
+
+    window.onload = function () {
+        var id2 = $.get("folio");
+        //alert("entra");
+        informacion(id2);
+    };
+    </script>
+</body>
+</html>
